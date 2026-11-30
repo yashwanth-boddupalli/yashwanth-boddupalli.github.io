@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yashwanth Boddupalli — Learning. Building. Improving.</title>
-<meta name="description" content="Yashwanth Boddupalli — a second-year CSE Data Science student who learns by building. Projects across software, AI, data science, IoT and cybersecurity.">
+<meta name="description" content="Yashwanth Boddupalli — CSE (Data Science) student and product builder. Creator of LCO CONNECT (live SaaS) and Loan Ledger. Open to internships and freelance projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -155,12 +155,21 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
 .feat-list li::before{content:"▸";color:var(--cyan);font-weight:700}
 @media(max-width:700px){.feat-list{grid-template-columns:1fr}}
 .glow-card{border-color:rgba(139,92,246,.35);box-shadow:0 0 60px rgba(139,92,246,.12)}
+.progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));z-index:200;width:0}
+.marquee{margin-top:56px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06);padding:16px 0}
+.marquee-track{display:flex;gap:34px;width:max-content;animation:scrollx 30s linear infinite;align-items:center}
+.marquee-track span{font-family:var(--font-d);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);white-space:nowrap}
+.marquee-track i{color:var(--violet);font-style:normal;font-size:11px}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+h2{letter-spacing:-.03em}
+.card h3{letter-spacing:-.015em}
 </style>
 
 </head>
 <body>
 <div class="aurora"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
 <div class="grid-overlay"></div>
+<div class="progress" id="progress"></div>
 
 <nav id="nav">
   <div class="nav-inner">
@@ -171,7 +180,7 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
       <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
       <a href="#hackathons">Hackathons</a>
-      <a href="#journey">Journey</a>
+      <a href="#journey">Milestones</a>
       <a href="#contact" class="nav-cta">Let's talk →</a>
     </div>
   </div>
@@ -180,25 +189,29 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
 <!-- ============ HERO ============ -->
 <header class="hero" id="home">
   <div class="hero-inner">
-    <div class="hero-badge reveal in"><span class="dot"></span> CSE (Data Science) · 2nd Year · CMR CET, Hyderabad</div>
+    <div class="hero-badge reveal in"><span class="dot"></span> Open to Internships &amp; Freelance Projects · Hyderabad, India</div>
     <h1>
       <span class="line">Learning.</span>
       <span class="line">Building.</span>
       <span class="line grad">Improving.</span>
     </h1>
-    <p class="hero-sub">I'm <b style="color:#fff">Yashwanth Boddupalli</b> — a second-year CSE Data Science student who learns by building. I turn ideas into real projects across software, AI, data and cybersecurity.</p>
+    <p class="hero-sub">I'm <b style="color:#fff">Yashwanth Boddupalli</b> — a CSE (Data Science) student and product builder. I design, build and ship real software: SaaS platforms, web apps and AI products that people actually use.</p>
     <div class="rotator">Currently exploring → <span id="typed"></span><span class="caret"></span></div>
     <div class="hero-ctas">
       <a class="btn btn-primary" href="#projects">See my projects ↓</a>
       <a class="btn btn-ghost" href="https://github.com/yashwanth-boddupalli" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
     <div class="hero-stats">
-      <div class="stat"><b><em>6</em></b><small>projects built &amp; exploring</small></div>
-      <div class="stat"><b><em>4</em></b><small>hackathons with my team</small></div>
-      <div class="stat"><b><em>8</em></b><small>technologies in my workflow</small></div>
-      <div class="stat"><b><em>1</em></b><small>SaaS concept in progress</small></div>
+      <div class="stat"><b><em>2</em></b><small>products live in production</small></div>
+      <div class="stat"><b><em>4</em></b><small>hackathons · 4th at Azuraa</small></div>
+      <div class="stat"><b><em>SIH 2026</em></b><small>selected at college level</small></div>
+      <div class="stat"><b><em>1</em></b><small>journal paper co-authored</small></div>
     </div>
   </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track">
+      <span>React</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Supabase</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Tailwind CSS</span><i>✦</i><span>Python</span><i>✦</i><span>SaaS Products</span><i>✦</i><span>UI / UX</span><i>✦</i><span>Vercel</span><i>✦</i><span>Conversational AI</span><i>✦</i>
+      <span>React</span><i>✦</i><span>TypeScript</span><i>✦</i><span>Supabase</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>Tailwind CSS</span><i>✦</i><span>Python</span><i>✦</i><span>SaaS Products</span><i>✦</i><span>UI / UX</span><i>✦</i><span>Vercel</span><i>✦</i><span>Conversational AI</span><i>✦</i>
+    </div></div>
   <div class="scroll-cue"><div class="wheel"></div>scroll</div>
 </header>
 
@@ -207,14 +220,14 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
   <div class="wrap">
     <div class="eyebrow reveal">About me</div>
     <h2 class="reveal">A student who <span class="grad">learns by building</span></h2>
-    <p class="sub reveal">I'm early in my technical journey — and instead of pretending otherwise, I experiment. A lot.</p>
+    <p class="sub reveal">I don't just study technology — I ship it. Real products, real users, real deployments.</p>
     <div class="grid-2" style="margin-top:44px">
       <div class="card reveal">
         <div class="icon">👋</div>
         <h3>Hey, I'm Yashwanth</h3>
-        <p>I'm a second-year B.Tech student in Computer Science &amp; Engineering (Data Science) at CMR College of Engineering &amp; Technology, Hyderabad.</p>
-        <p style="margin-top:12px">My projects have taken me across C programming and data structures, Arduino and IoT, web development, AI-assisted development and SaaS concepts. I've worked on things like <b style="color:#fff">LCO&nbsp;CONNECT</b> — an idea for digitizing local cable &amp; broadband operations — alongside academic projects in embedded systems and web tech.</p>
-        <p style="margin-top:12px">Right now I'm exploring <b style="color:#fff">data science</b>, <b style="color:#fff">AI</b>, <b style="color:#fff">software development</b> and <b style="color:#fff">cybersecurity</b> — interested in how technology solves practical problems. I enjoy experimenting, building, breaking things, fixing them, and learning along the way.</p>
+        <p>I'm a B.Tech student in Computer Science &amp; Engineering (Data Science) at CMR College of Engineering &amp; Technology, Hyderabad — and a builder who takes products from idea to production.</p>
+        <p style="margin-top:12px">My work spans full-stack web development, SaaS architecture, AI products and product design. My flagship build is <b style="color:#fff">LCO&nbsp;CONNECT</b> — a multi-tenant SaaS that digitizes local cable &amp; broadband operations, completed and live in production at lcoconnect.in. I also built and shipped <b style="color:#fff">Loan Ledger</b>, a loan-management PWA now in real use.</p>
+        <p style="margin-top:12px">My focus areas are <b style="color:#fff">software development</b>, <b style="color:#fff">data science</b>, <b style="color:#fff">AI products</b> and <b style="color:#fff">cybersecurity</b>. I care about solving practical problems for real businesses and users — and shipping the solution, not just pitching it.</p>
       </div>
       <div class="card reveal d1">
         <div class="icon">⚙️</div>
@@ -235,9 +248,9 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
 <!-- ============ EXPLORING ============ -->
 <section id="exploring" style="padding-top:40px">
   <div class="wrap">
-    <div class="eyebrow reveal">What I'm exploring</div>
-    <h2 class="reveal">Curious about <span class="grad">a lot of things</span></h2>
-    <p class="sub reveal">Studying CSE Data Science gave me the foundation — curiosity did the rest. Here's where my attention is right now.</p>
+    <div class="eyebrow reveal">Focus areas</div>
+    <h2 class="reveal">What I <span class="grad">build with</span></h2>
+    <p class="sub reveal">Four areas, one goal: products that work in the real world.</p>
     <div class="grid-4">
       <div class="card reveal"><div class="icon">📊</div><h3>Data Science</h3><p>Python, data analysis, ML fundamentals and data-oriented problem solving. My degree's home turf.</p></div>
       <div class="card reveal d1"><div class="icon">💻</div><h3>Software Development</h3><p>Modern frontend with React and TypeScript, backend integration, and shipping real deployments.</p></div>
@@ -245,7 +258,7 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
       <div class="card reveal d3"><div class="icon">🔐</div><h3>Cybersecurity</h3><p>An area I'm actively learning — exploring security fundamentals and how systems get attacked and defended.</p></div>
     </div>
     <div class="chips reveal" style="margin-top:26px">
-      <span class="chip plain">Web Development</span><span class="chip plain">IoT &amp; Embedded Systems</span><span class="chip plain">UI / UX</span><span class="chip plain">Rapid Prototyping</span><span class="chip plain">SaaS Products</span><span class="chip plain">Freelancing</span>
+      <span class="chip plain">Web Development</span><span class="chip plain">UI / UX</span><span class="chip plain">Rapid Prototyping</span><span class="chip plain">SaaS Products</span><span class="chip plain">Product Design</span>
     </div>
   </div>
 </section>
@@ -259,7 +272,7 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
     <div class="grid-3">
       <div class="card reveal">
         <div class="icon">⌨️</div><h3>Languages</h3>
-        <div class="chips"><span class="chip">Python</span><span class="chip">C</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">SQL</span></div>
+        <div class="chips"><span class="chip">Python</span><span class="chip">C</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">SQL</span></div>
       </div>
       <div class="card reveal d1">
         <div class="icon">🎨</div><h3>Frontend</h3>
@@ -275,8 +288,8 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
         <p style="margin-top:14px;font-size:13.5px">Concepts: data structures, linked lists, OOP, algorithms, problem solving.</p>
       </div>
       <div class="card reveal d1">
-        <div class="icon">✨</div><h3>AI Platforms Explored</h3>
-        <div class="chips"><span class="chip">Claude</span><span class="chip">Lovable</span><span class="chip">Framer AI</span><span class="chip">Webflow</span><span class="chip">Manus AI</span><span class="chip">Devin</span><span class="chip">Codex</span></div>
+        <div class="icon">🚀</div><h3>Product &amp; Deployment</h3>
+        <div class="chips"><span class="chip">Vercel</span><span class="chip">Custom domains &amp; DNS</span><span class="chip">Business email setup</span><span class="chip">PWA</span><span class="chip cyan">AI-assisted development workflow</span></div>
       </div>
       <div class="card reveal d2">
         <div class="icon">🖌️</div><h3>Design &amp; Product</h3>
@@ -291,18 +304,18 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
   <div class="wrap">
     <div class="eyebrow reveal">Featured projects</div>
     <h2 class="reveal">Things I've <span class="grad">built &amp; explored</span></h2>
-    <p class="sub reveal">From a SaaS concept for local businesses to Arduino experiments — each one taught me something new.</p>
+    <p class="sub reveal">Shipped products and hackathon builds — every one live, real and linked below.</p>
 
     <div class="bento">
       <!-- LCO CONNECT — featured -->
       <div class="card span6 glow-card reveal">
         <div class="proj-top">
           <div class="icon" style="margin-bottom:0">📡</div>
-          <span class="tag featured">★ Featured project</span>
+          <span class="tag featured">● Live in production · Completed</span>
         </div>
         <h3 style="font-size:30px;margin:18px 0 4px">LCO CONNECT</h3>
         <p style="color:var(--cyan);font-size:14px;font-weight:600;letter-spacing:.06em;margin-bottom:12px">MULTI-TENANT SAAS · WEB APPLICATION</p>
-        <p style="max-width:760px">A platform concept for local cable TV, broadband and Wi-Fi operators — the people who still run on phone calls, WhatsApp and paper records. LCO CONNECT brings customers, payments, complaints, technicians and plans into one digital workspace. It grew out of thinking about a real local business, Tiranga Cable TV &amp; Internet: <i style="color:#fff">from solving a real local problem to exploring a scalable SaaS solution.</i></p>
+        <p style="max-width:760px">A completed, production multi-tenant SaaS platform for local cable TV, broadband and Wi-Fi operators — the people who still run on phone calls, WhatsApp and paper records. LCO CONNECT brings customers, payments, complaints, technicians and plans into one digital workspace. It grew out of a real local business, Tiranga Cable TV &amp; Internet: <i style="color:#fff">from a real local problem to a shipped, scalable SaaS product.</i></p>
         <div class="flow">
           <span>LCO registration</span><i>→</i><span>Verification</span><i>→</i><span>Super Admin approval</span><i>→</i><span>LCO workspace</span><i>→</i><span>Customers</span><i>→</i><span>Payments</span><i>→</i><span>Service requests</span>
         </div>
@@ -313,61 +326,45 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
           <li>Broadband &amp; cable plan billing with UPI payment exploration</li>
           <li>Admin dashboard: customers, payments, complaints, requests</li>
           <li>Technician dashboard: tickets, status updates, closures</li>
+          <li>Built with Team 12 as our SIE project — project completed, external review done, and an IEEE-format journal paper co-authored on it</li>
         </ul>
         <div class="chips"><span class="chip">React</span><span class="chip">Tailwind CSS</span><span class="chip">Supabase</span><span class="chip">SQL</span><span class="chip">Vercel</span><span class="chip">AI-assisted dev</span></div>
         <div class="proj-links">
-          <a class="plink solid" href="https://lco-connect-project.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a>
+          <a class="plink solid" href="https://www.lcoconnect.in" target="_blank" rel="noopener">Live product ↗</a>
           <a class="plink" href="https://github.com/yashwanth-boddupalli/lco-connect-project" target="_blank" rel="noopener">Source code ↗</a>
         </div>
       </div>
 
-      <!-- Dev Dash -->
+      <!-- Loan Ledger -->
       <div class="card span3 reveal">
-        <div class="proj-top"><div class="icon" style="margin-bottom:0">🎓</div><span class="tag concept">Concept</span></div>
-        <h3 style="margin:18px 0 4px">Dev Dash</h3>
-        <p style="color:var(--cyan);font-size:13px;font-weight:600;letter-spacing:.06em;margin-bottom:12px">AI · STUDENT PLATFORM</p>
-        <p>An AI-powered student counselling &amp; college decision-support concept — helping students make sense of options after entrance exam results through AI-assisted recommendations and organized information. A prototype-stage exploration, not a deployed product.</p>
-        <div class="chips"><span class="chip">AI</span><span class="chip">Product concept</span><span class="chip">Prototyping</span></div>
+        <div class="proj-top"><div class="icon" style="margin-bottom:0">💰</div><span class="tag featured">★ Shipped live</span></div>
+        <h3 style="margin:18px 0 4px">Loan Ledger</h3>
+        <p style="color:var(--cyan);font-size:13px;font-weight:600;letter-spacing:.06em;margin-bottom:12px">PWA · REAL USER · SUPABASE</p>
+        <p>A loan-management PWA built and shipped live for a real user: borrower profiles, interest (monthly/weekly), total repayable, due status (overdue / upcoming / today), payment history with FIFO recompute, and late charges fixed at loan creation.</p>
+        <div class="chips"><span class="chip">TypeScript</span><span class="chip">Supabase</span><span class="chip">PWA</span></div>
+        <div class="proj-links"><a class="plink solid" href="https://loan-ledger-red.vercel.app" target="_blank" rel="noopener">Live app ↗</a></div>
       </div>
 
-      <!-- VAKaura -->
-      <div class="card span3 reveal d1">
-        <div class="proj-top"><div class="icon" style="margin-bottom:0">🔌</div><span class="tag academic">IoT · Academic</span></div>
-        <h3 style="margin:18px 0 4px">VAKaura</h3>
-        <p style="color:var(--cyan);font-size:13px;font-weight:600;letter-spacing:.06em;margin-bottom:12px">IOT · EMBEDDED SYSTEMS</p>
-        <p>An academic IoT project with Arduino Uno, ultrasonic &amp; piezoelectric sensors, MPU6050, HX711 load cell, LEDs and buzzers — experimenting with real-time monitoring, sensor input and embedded programming.</p>
-        <div class="chips"><span class="chip">Arduino</span><span class="chip">Sensors</span><span class="chip">Embedded C</span></div>
-      </div>
-
-      <!-- ATM -->
-      <div class="card span2 reveal">
-        <div class="icon">🏧</div><h3>ATM Simulation</h3>
-        <p>C program practicing data structures — withdrawals, deposits, balance inquiry, mini statements, PIN validation and multi-user transaction handling with structs &amp; linked lists.</p>
-        <div class="chips"><span class="chip">C</span><span class="chip">Linked Lists</span></div>
-      </div>
-
-      <!-- E-commerce cart -->
-      <div class="card span2 reveal d1">
-        <div class="icon">🛒</div><h3>E-Commerce Cart</h3>
-        <p>Academic project exploring how linked lists manage products and cart operations — dynamic data management, product handling and cart manipulation in C.</p>
-        <div class="chips"><span class="chip">C</span><span class="chip">Data Structures</span></div>
-      </div>
-
-      <!-- Pendulum -->
-      <div class="card span2 reveal d2">
-        <div class="icon">⏱️</div><h3>Digital Pendulum</h3>
-        <p>Arduino-based pendulum movement measurement — sensor input, embedded processing and LCD display output. An academic dive into real-time physical measurement.</p>
-        <div class="chips"><span class="chip">Arduino</span><span class="chip">Sensors</span><span class="chip">LCD</span></div>
-      </div>
     </div>
 
-    <div class="card reveal" style="margin-top:20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap">
-      <div class="icon" style="margin:0">📚</div>
-      <div style="flex:1;min-width:240px">
-        <h3 style="margin-bottom:6px">Academic foundations</h3>
-        <p style="font-size:14px">Coursework &amp; labs that shaped how I think: data structures, OOP, DBMS, computer organization, software engineering, discrete mathematics.</p>
+
+      <!-- StockSense -->
+      <div class="card span3 reveal d1">
+        <div class="proj-top"><div class="icon" style="margin-bottom:0">📦</div><span class="tag hack">Hackathon build</span></div>
+        <h3 style="margin:18px 0 4px">StockSense</h3>
+        <p style="color:var(--cyan);font-size:13px;font-weight:600;letter-spacing:.06em;margin-bottom:12px">ODOO × GCET HACKATHON</p>
+        <p>An intelligent inventory management system built for the Odoo × GCET Hyderabad Hackathon — real-time stock visibility, streamlined warehouse operations and actionable insights in a clean, modern interface.</p>
+        <div class="chips"><span class="chip">JavaScript</span><span class="chip">Inventory Systems</span><span class="chip">Dashboard UI</span></div>
+        <div class="proj-links"><a class="plink" href="https://github.com/yashwanth-boddupalli/ODOOxGCET-Parallax" target="_blank" rel="noopener">Source code ↗</a></div>
       </div>
-      <div class="chips" style="margin:0"><span class="chip plain">Data Structures</span><span class="chip plain">Java / OOP</span><span class="chip plain">DBMS</span><span class="chip plain">COA</span><span class="chip plain">Software Engg.</span><span class="chip plain">Discrete Maths</span></div>
+
+<div class="card reveal" style="margin-top:20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+      <div class="icon" style="margin:0">🐙</div>
+      <div style="flex:1;min-width:240px">
+        <h3 style="margin-bottom:6px">More work on GitHub</h3>
+        <p style="font-size:14px">Every project above — and the code behind it — lives on my GitHub, along with my hackathon builds and experiments.</p>
+      </div>
+      <a class="plink solid" href="https://github.com/yashwanth-boddupalli" target="_blank" rel="noopener">github.com/yashwanth-boddupalli ↗</a>
     </div>
   </div>
 </section>
@@ -377,7 +374,7 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
   <div class="wrap">
     <div class="eyebrow reveal">Hackathons</div>
     <h2 class="reveal">Building <span class="grad">under pressure</span></h2>
-    <p class="sub reveal">My team has taken part in around four hackathons — collaborating on product ideas, prototypes and technical solutions, and placing 4th at the Azuraa event.</p>
+    <p class="sub reveal">Four hackathons with my team — every one ended with a working product, not just a pitch.</p>
     <div class="bento">
       <div class="card span4 glow-card reveal">
         <div class="proj-top"><div class="icon" style="margin-bottom:0">🌦️</div><span class="tag hack">Hackathon · SIH 2026</span></div>
@@ -389,28 +386,27 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
         <div class="proj-links"><a class="plink solid" href="https://saarthi-intelligence.vercel.app/" target="_blank" rel="noopener">View prototype ↗</a></div>
       </div>
       <div class="card span2 reveal d1">
-        <div class="icon">🏆</div><h3>Team builds</h3>
-        <p style="font-size:14px">Hackathons are a team sport. Alongside my work, teammates explored their own concepts:</p>
-        <div class="chips"><span class="chip">RentIt — tool-rental concept</span><span class="chip">Bloom It — flower-shop marketplace</span></div>
-        <p style="margin-top:14px;font-size:13.5px;color:var(--faint)">Different projects, one team learning to ship ideas fast.</p>
+        <div class="icon">🏆</div><h3>Results &amp; range</h3>
+        <p style="font-size:14px"><b style="color:#fff">4th place at Azuraa</b>, college-level selection at SIH 2026, and a working inventory product at the Odoo × GCET Hackathon — four hackathons, four shipped builds.</p>
+        <div class="chips"><span class="chip">Azuraa — 4th place</span><span class="chip">Odoo × GCET</span><span class="chip">SIH 2026</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ JOURNEY ============ -->
+<!-- ============ MILESTONES ============ -->
 <section id="journey" style="padding-top:40px">
   <div class="wrap">
-    <div class="eyebrow reveal">Learning journey</div>
-    <h2 class="reveal">How I got <span class="grad">here</span></h2>
-    <p class="sub reveal">Not a straight line — a widening spiral. Every step turned into a project.</p>
+    <div class="eyebrow reveal">Milestones</div>
+    <h2 class="reveal">From first build to <span class="grad">production</span></h2>
+    <p class="sub reveal">A short, honest timeline — every step here shipped something real.</p>
     <div class="timeline">
-      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">Foundations</span><h3>Programming &amp; Data Structures</h3><p>C programming, linked lists, structs, algorithms and problem solving — ATM simulation and e-commerce cart projects.</p></div></div>
-      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">Hardware era</span><h3>Arduino &amp; IoT</h3><p>Sensors, embedded programming and real-time monitoring — VAKaura and the digital pendulum indicator.</p></div></div>
-      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">Going visual</span><h3>Web Development</h3><p>HTML, CSS, JavaScript, React and Tailwind — discovering UI/UX, glassmorphism and smooth interactions.</p></div></div>
-      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">Level up</span><h3>AI-Assisted Workflows</h3><p>Rapid prototyping with modern AI tools — idea to working prototype in hours, then understanding every line.</p></div></div>
-      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">Real systems</span><h3>Backend &amp; SaaS</h3><p>Supabase auth, RLS, SQL triggers — and the LCO CONNECT concept: multi-tenant SaaS for local operators.</p></div></div>
-      <div class="t-item reveal"><div class="t-dot now"></div><div class="t-card card glow-card"><span class="t-when">Right now</span><h3>Data Science × Cybersecurity</h3><p>ML fundamentals and data-oriented problem solving on one side, security fundamentals on the other. The spiral continues.</p></div></div>
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">2025</span><h3>Started building</h3><p>Began my B.Tech in CSE (Data Science) at CMR CET and started turning ideas into working software — web apps, prototypes and team hackathon builds.</p></div></div>
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">Hackathons</span><h3>Four hackathons, four shipped builds</h3><p>Competed with my team across four hackathons — including a 4th-place finish at Azuraa and an inventory product at the Odoo × GCET Hackathon.</p></div></div>
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">Sep 2026</span><h3>SIH 2026 — college-level selection</h3><p>SAARTHI, our conversational AI for weather alerts (Team Parallax, SIH26068), was selected at the college level for Smart India Hackathon 2026.</p></div></div>
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">Oct 2026</span><h3>LCO CONNECT goes live in production</h3><p>Launched LCO CONNECT on its own domain, lcoconnect.in, with business email — a multi-tenant SaaS for local cable &amp; broadband operators.</p></div></div>
+      <div class="t-item reveal"><div class="t-dot"></div><div class="t-card card"><span class="t-when">Nov 2026</span><h3>Loan Ledger shipped · LCO CONNECT completed</h3><p>Built and shipped Loan Ledger, a loan-management PWA for a real user, and completed LCO CONNECT — SIE external review done, journal paper co-authored.</p></div></div>
+      <div class="t-item reveal"><div class="t-dot now"></div><div class="t-card card glow-card"><span class="t-when">Right now</span><h3>Open to work</h3><p>Open to internships and freelance projects — building real products while I study, and looking for the next problem worth shipping.</p></div></div>
     </div>
   </div>
 </section>
@@ -419,11 +415,11 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
 <section id="tools" style="padding-top:40px">
   <div class="wrap">
     <div class="eyebrow reveal">Toolbox</div>
-    <h2 class="reveal">Tools I've <span class="grad">explored</span></h2>
-    <p class="sub reveal">Presented honestly — as tools I've explored and experimented with, not mastered.</p>
+    <h2 class="reveal">My production <span class="grad">stack</span></h2>
+    <p class="sub reveal">The stack behind the products above — used in production, not just in tutorials.</p>
     <div class="card reveal" style="margin-top:44px">
       <div class="chips" style="margin-top:0">
-        <span class="chip">Python</span><span class="chip">C</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Tailwind CSS</span><span class="chip">Supabase</span><span class="chip">SQL</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Vercel</span><span class="chip">Claude</span><span class="chip">Manus AI</span><span class="chip">Emergent</span><span class="chip">Devin</span><span class="chip">Codex</span><span class="chip">Antigravity</span><span class="chip">Lovable</span><span class="chip">Framer AI</span><span class="chip">Webflow</span><span class="chip">Gamma</span><span class="chip">Figma</span><span class="chip">Higgsfield</span><span class="chip">Edge Impulse</span>
+        <span class="chip">Python</span><span class="chip">C</span><span class="chip">Java</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Tailwind CSS</span><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">SQL</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span><span class="chip">Vercel</span><span class="chip">Figma</span>
       </div>
     </div>
   </div>
@@ -441,7 +437,7 @@ nav.scrolled{background:rgba(6,7,13,.72);backdrop-filter:blur(18px);-webkit-back
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/yashwanth-boddupalli-01b763365/" target="_blank" rel="noopener">LinkedIn ↗</a>
         <a class="btn btn-ghost" href="mailto:boddupalliyashwanth@gmail.com">Email me ✉</a>
       </div>
-      <p style="margin-top:26px;font-size:13px;color:var(--faint)">Open to internships, freelance experiments &amp; hackathon teams.</p>
+      <p style="margin-top:26px;font-size:13px;color:var(--faint)">Open to internships, freelance projects &amp; hackathon teams.</p>
     </div>
   </div>
 </section>
@@ -472,6 +468,9 @@ footer{padding:44px 0 54px;border-top:1px solid rgba(255,255,255,.07)}
 <script>
 // capture-mode: when opened with #figmacapture=... show final states (for Figma capture)
 if(location.hash.indexOf('figmacapture')>-1){document.documentElement.classList.add('capture-mode')}
+// scroll progress
+const prog=document.getElementById('progress');
+addEventListener('scroll',()=>{const h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 // nav scroll state
 const nav=document.getElementById('nav');
 addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
