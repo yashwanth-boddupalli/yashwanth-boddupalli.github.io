@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#06070d">
 <title>Yashwanth Boddupalli — Learning. Building. Improving.</title>
 <meta name="description" content="Yashwanth Boddupalli — CSE (Data Science) student and product builder. Creator of LCO CONNECT (live SaaS) and Loan Ledger. Open to internships and freelance projects.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -463,6 +464,48 @@ h2{letter-spacing:-.03em}
 .t-card p{color:var(--muted);font-size:14.5px}
 /* ---------- footer ---------- */
 footer{padding:44px 0 54px;border-top:1px solid rgba(255,255,255,.07)}
+
+/* ---------- mobile polish (v2.1) ---------- */
+@media(max-width:860px){
+  .nav-links a:not(.nav-cta){display:none}
+  .nav-cta{min-height:44px;display:inline-flex;align-items:center}
+}
+@media(max-width:640px){
+  section{padding:68px 0}
+  .wrap,.nav-inner,.hero-inner{padding:0 18px}
+  .hero{padding:118px 0 64px;min-height:auto}
+  .hero h1{font-size:clamp(40px,12.5vw,52px)}
+  .hero-sub{font-size:16px}
+  .hero-badge{font-size:12px;padding:8px 14px}
+  .hero-ctas{gap:12px}
+  .btn{padding:14px 22px;font-size:15px;flex:1 1 auto;justify-content:center;min-height:48px}
+  .hero-stats{gap:10px}
+  .stat{flex:1 1 44%;padding:14px 16px}
+  .stat b{font-size:21px}
+  .card{padding:24px 20px;border-radius:18px}
+  .grid-4,.grid-3,.grid-2{grid-template-columns:1fr;gap:14px;margin-top:32px}
+  .bento{gap:14px;margin-top:32px}
+  .proj-links .plink{flex:1 1 auto;justify-content:center;min-height:46px}
+  .chips{gap:8px}
+  .chip{font-size:12.5px;padding:7px 13px}
+  .timeline{padding-left:24px;margin-top:36px}
+  .t-dot{left:-23px;width:14px;height:14px;top:24px}
+  .t-card{padding:20px}
+  .marquee{margin-top:40px;padding:12px 0}
+  .marquee-track span{font-size:12.5px}
+  .blob.b1{width:300px;height:300px}
+  .blob.b2{width:260px;height:260px}
+  .blob.b3{width:240px;height:240px}
+  .scroll-cue{display:none}
+  h2{font-size:clamp(27px,7.6vw,34px)}
+  .sub{font-size:15.5px}
+  footer .wrap{flex-direction:column;text-align:center;justify-content:center}
+  #contact .card{padding:44px 22px !important}
+}
+@media(max-width:380px){
+  .stat{flex:1 1 100%}
+  .logo{font-size:19px}
+}
 </style>
 
 <script>
