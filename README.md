@@ -1,11 +1,14 @@
-# Yashwanth Boddupalli — Portfolio
+# Yashwanth Boddupalli
 
-My professional portfolio: **https://yashwanth-boddupalli.github.io**
+[Portfolio on Vercel](https://yashwanth-boddupalligithubio.vercel.app/) · [GitHub Pages](https://yashwanth-boddupalli.github.io/)
 
-CSE (Data Science) student and product builder. Creator of **LCO CONNECT** (multi-tenant SaaS, live in production at [lcoconnect.in](https://www.lcoconnect.in)) and **Loan Ledger** (loan-management PWA, shipped live). SIH 2026 college-level selection with Team Parallax (SAARTHI).
+My portfolio covers LCO Connect, Loan Ledger, StockSense and Team Parallax’s SAARTHI concept. The interface illustrations use sample data.
 
-Single-file HTML/CSS/JS — glassmorphism, scroll animations, interactive cards. Tagline: *Learning. Building. Improving.*
+Open `index.html` or serve the repository root with a static web server. No build step or package installation is needed.
 
-- GitHub: https://github.com/yashwanth-boddupalli
-- LinkedIn: https://www.linkedin.com/in/yashwanth-boddupalli-01b763365/
-- Email: boddupalliyashwanth@gmail.com
+- `index.html` contains the projects, milestones, skills, contact links and metadata.
+- `style.css` includes the responsive layouts, illustrative project previews and reduced-motion rules.
+- `portfolio.js` handles navigation, pointer movement and copying the email address.
+- `hello.jpg` is the generated computer illustration. `mark.svg` is the favicon.
+
+[GitHub](https://github.com/yashwanth-boddupalli) · [LinkedIn](https://www.linkedin.com/in/yashwanth-boddupalli-01b763365/) · [Email](mailto:boddupalliyashwanth@gmail.com)
